@@ -1,0 +1,102 @@
+body{
+    background: url(kepek/teglafal.jpg);
+}
+
+.tarolo{
+    background: black;
+    width: 80%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+#korso{
+    max-width: 600px;
+    max-height: 400px;
+}
+
+.tartalom{
+    text-align: justify;
+    color: white;
+    border: 2px solid white;
+}
+
+.tartalom img{
+    float: left;
+    margin: 20px;
+}
+
+.tartalom h2{
+    margin: 10px;
+}
+
+.tartalom li{
+    margin: 8px;
+}
+
+.sor{
+    display: flex;
+    align-items: flex-start;
+    gap: 3px;
+}
+
+.torol{
+    clear: both;
+}
+
+.lablec{
+    background-color: white;
+    text-align: center;
+    padding: 10px ;
+}
+
+#sorfurdo{
+    width: 300px;
+    vertical-align: top;
+}
+
+.menu ul{
+    padding: 7px;
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    border: white solid 2px;
+    background-color: rgb(67, 67, 67);
+    margin: 0px;
+}
+
+.menu li{
+    margin: 2px;
+    padding: 7px;
+    border-right: 1px solid black;
+    text-align: center;
+    border: white solid 2px;
+    background-color: rgb(30, 30, 30);
+    border-radius: 10px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: red;
+}
+
+.menu li:hover{
+    background: white;
+}
+
+.menu li:hover{
+    color: black;
+}
+
+@media screen and (max-width: 500px){
+    .menu ul{
+        grid-template-columns: 1fr;
+    }
+    .tarolo{
+        width: 100%;
+        font-size:calc(4px + 2vw);
+    }
+    img{
+        width: 100%;
+        height: auto;
+    }
+}
